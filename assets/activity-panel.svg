@@ -36,7 +36,7 @@
     <line x1="451" y1="24" x2="451" y2="130" stroke="#cbd5e1" stroke-width="2" opacity=".72"/>
     <text x="112" y="64" text-anchor="middle" fill="#6ea8ff" font-family="Segoe UI, Arial" font-size="34" font-weight="800">0</text>
     <text x="112" y="98" text-anchor="middle" fill="#6ea8ff" font-family="Consolas, monospace" font-size="15">Contributions</text>
-    <text x="112" y="125" text-anchor="middle" fill="#22e6c3" font-family="Consolas, monospace" font-size="13">Jan 1 - Jan 1</text>
+    <text x="112" y="125" text-anchor="middle" fill="#22e6c3" font-family="Consolas, monospace" font-size="13">Jan 1 - Jan 2</text>
     <circle cx="338" cy="67" r="43" fill="none" stroke="#67e8f9" stroke-width="7" filter="url(#softGlow)"/>
     <path d="M338 18c8 10 5 20 0 26-5-6-8-16 0-26z" fill="#67e8f9" filter="url(#softGlow)"/>
     <text x="338" y="78" text-anchor="middle" fill="#c084fc" font-family="Segoe UI, Arial" font-size="31" font-weight="800">0</text>
@@ -55,15 +55,17 @@
     <text x="78" y="438" text-anchor="middle" transform="rotate(-90 78 438)" fill="#6ea8ff" font-family="Consolas, monospace" font-size="12">Contributions</text>
     <text x="550" y="524" text-anchor="middle" fill="#6ea8ff" font-family="Consolas, monospace" font-size="12">Last 31 days</text>
     <g clip-path="url(#chartClip)">
-      <polyline points="96,500" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)"/>
+      <polyline points="96,500 1004,500" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)"/>
     </g>
     <circle cx="96" cy="500" r="4" fill="#4b5f7a" opacity=".72"><title>2027-01-01: 0 contributions</title></circle>
+      <circle cx="1004" cy="500" r="4" fill="#4b5f7a" opacity=".72"><title>2027-01-02: 0 contributions</title></circle>
     <text x="96" y="532" text-anchor="middle" fill="#6ea8ff" font-family="Consolas, monospace" font-size="12">1</text>
+      <text x="1004" y="532" text-anchor="middle" fill="#6ea8ff" font-family="Consolas, monospace" font-size="12">2</text>
   </g>
 
   <g font-family="Consolas, monospace" font-size="16" font-weight="700">
     <text x="338" y="594" fill="#e5eefb">repos publicos: 22</text>
     <text x="526" y="594" fill="#67e8f9">current streak: 0</text>
-    <text x="734" y="594" fill="#22e6c3">updated: Jan 1</text>
+    <text x="734" y="594" fill="#22e6c3">updated: Jan 2</text>
   </g>
 </svg>
